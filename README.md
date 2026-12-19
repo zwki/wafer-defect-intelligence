@@ -127,8 +127,4 @@ wafer-defect-detection/
 
 ## 8. 项目方向
 
-深度学习 / 工业视觉 / 晶圆缺陷识别 / 开放集识别git add -A
-git commit -m "docs: 初始化项目 README、依赖清单与 gitignore"
-git branch -M main
-git remote add origin https://github.com/zwki/wafer-defect-intelligence.git
-git push -u origin main
+深度学习 / 工业视觉 / 晶圆缺陷识别 / 开放集识别
