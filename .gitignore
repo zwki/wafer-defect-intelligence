@@ -27,5 +27,6 @@ Thumbs.db
 *.onnx
 
 # 数据集（不直接上传原始数据）
-data/
+data/raw/
 datasets/
+
