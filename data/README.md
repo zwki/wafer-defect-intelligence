@@ -10,7 +10,7 @@
 - Kaggle：https://www.kaggle.com/datasets/brandonpyle/wm-811k-wafer-map
 - MIR-Lab 官方：https://mirlab.org/dataSet/public/MIR-WM811K.zip
 
-下载后得到 `LSWMD.pkl`（本项目文件名为 `LSWMD_new.pkl`）。
+下载后得到 `LSWMD_new.pkl`
 
 ## 2. 数据集规模（本项目实测）
 
